@@ -8,7 +8,7 @@ const CONFIG = {
     timeout: 120000, // 2 minutes
     delayBetweenPages: 3000, // Increased to 3 seconds
     startPage: 1,
-    maxPages: 3 // Set to null for unlimited
+    maxPages: 911 // Set to null for unlimited
 };
 
 // Sleep function for older Puppeteer versions
@@ -95,16 +95,13 @@ async function scrapeZonalValues() {
     let failedPages = [];
     let hasNextPage = true;
     
-    // Global seen set to track duplicates across ALL pages
-    const globalSeen = new Set();
-    
     try {
         while (hasNextPage && (CONFIG.maxPages === null || currentPage <= CONFIG.maxPages)) {
             console.log(`\n📄 Page ${currentPage}/${CONFIG.maxPages || '?'}`);
             
             const url = currentPage === 1 
-                ? 'https://cebu.zonalvalue.com/' 
-                : `https://cebu.zonalvalue.com/?page=${currentPage}`;
+                ? 'https://ilocosnorte.zonalvalue.com/' 
+                : `https://ilocosnorte.zonalvalue.com/?page=${currentPage}`;
             
             try {
                 // Try to load the page
@@ -113,76 +110,91 @@ async function scrapeZonalValues() {
                 // Extract data
                 const pageData = await page.evaluate(() => {
                     const properties = [];
+                    const seen = new Set(); // To avoid duplicates
                     
-                    // Find all property cards
-                    const cards = document.querySelectorAll('.sv-tile_body');
+                    // Find all property cards - try multiple selectors
+                    let cards = document.querySelectorAll('.sv-tile_body');
+                    if (cards.length === 0) {
+                        cards = document.querySelectorAll('[class*="sv-tile"]');
+                    }
                     
                     cards.forEach(card => {
-                        // Must have h3 to be valid
-                        const h3 = card.querySelector('h3');
-                        if (!h3) return;
+                        // Skip if this is not a main tile (could be a sub-element)
+                        if (!card.querySelector('h3') && !card.querySelector('h2')) {
+                            return;
+                        }
                         
                         const property = {};
                         
                         // Get Street (h3)
-                        property['Street'] = h3.textContent.trim();
+                        const streetElem = card.querySelector('h3');
+                        if (streetElem) {
+                            property['Street'] = streetElem.textContent.trim();
+                        }
                         
                         // Get Description (h4)
-                        const h4 = card.querySelector('h4');
-                        if (h4) {
-                            property['Description'] = h4.textContent.trim();
+                        const descElem = card.querySelector('h4');
+                        if (descElem) {
+                            property['Description'] = descElem.textContent.trim();
                         }
                         
-                        // Get Barangay (p)
-                        const p = card.querySelector('p');
-                        if (p) {
-                            property['Barangay'] = p.textContent.trim();
+                        // Get Barangay (first p tag)
+                        const barangayElem = card.querySelector('p');
+                        if (barangayElem) {
+                            property['Barangay'] = barangayElem.textContent.trim();
                         }
                         
-                        // Get table data
+                        // Get table data - be flexible with selectors
                         const tableRows = card.querySelectorAll('[class*="table-row"]');
                         tableRows.forEach(row => {
+                            const allDivs = row.querySelectorAll('div');
+                            
+                            // Look for the name/value pair
                             let nameElem = row.querySelector('[class*="sv-name"]');
                             let valueElem = row.querySelector('[class*="sv-value"]');
                             
-                            if (!nameElem || !valueElem) {
-                                const allDivs = row.querySelectorAll('div');
-                                if (allDivs.length >= 2) {
-                                    nameElem = allDivs[0];
-                                    valueElem = allDivs[1];
-                                }
+                            // Fallback: if we have at least 2 divs, use them
+                            if (!nameElem && allDivs.length >= 2) {
+                                nameElem = allDivs[0];
+                                valueElem = allDivs[1];
                             }
                             
                             if (nameElem && valueElem) {
                                 const key = nameElem.textContent.trim().replace(':', '');
                                 const value = valueElem.textContent.trim();
-                                if (key && value && key.length < 50) {
+                                if (key && value && key.length < 50) { // Avoid taking entire paragraphs
                                     property[key] = value;
                                 }
                             }
                         });
                         
-                        // Get Zonal Value
+                        // Get Zonal Value - find the largest number that looks like a price
                         const allTextNodes = Array.from(card.querySelectorAll('h2, h3, h4, span, div'));
                         const numbers = [];
                         
                         allTextNodes.forEach(node => {
                             const text = node.textContent.trim();
+                            // Match price pattern
                             if (/^\d{1,3}(,\d{3})*(\.\d{2})?$/.test(text)) {
                                 const num = parseFloat(text.replace(/,/g, ''));
-                                if (num > 100) {
+                                if (num > 100) { // Reasonable price range
                                     numbers.push({ text: text, value: num });
                                 }
                             }
                         });
                         
+                        // Get the largest number as the zonal value
                         if (numbers.length > 0) {
                             numbers.sort((a, b) => b.value - a.value);
                             property['Zonal Value'] = numbers[0].text;
                         }
                         
-                        // Only add if has required fields
-                        if (property['Street'] && property['Zonal Value']) {
+                        // Create a unique key to avoid duplicates
+                        const uniqueKey = `${property['Street']}-${property['Description']}-${property['Classification']}-${property['Zonal Value']}`;
+                        
+                        // Only add if we have essential fields and it's not a duplicate
+                        if (property['Street'] && property['Zonal Value'] && !seen.has(uniqueKey)) {
+                            seen.add(uniqueKey);
                             properties.push(property);
                         }
                     });
@@ -190,29 +202,9 @@ async function scrapeZonalValues() {
                     return properties;
                 });
                 
-                // Filter duplicates using global seen set
-                const uniquePageData = [];
-                pageData.forEach(property => {
-                    // Create unique key using ALL fields
-                    const uniqueKey = JSON.stringify({
-                        street: property['Street'] || '',
-                        desc: property['Description'] || '',
-                        barangay: property['Barangay'] || '',
-                        city: property['City'] || '',
-                        province: property['Province'] || '',
-                        classification: property['Classification'] || '',
-                        value: property['Zonal Value'] || ''
-                    });
-                    
-                    if (!globalSeen.has(uniqueKey)) {
-                        globalSeen.add(uniqueKey);
-                        uniquePageData.push(property);
-                    }
-                });
-                
-                if (uniquePageData.length > 0) {
-                    allProperties = allProperties.concat(uniquePageData);
-                    console.log(`   ✓ Found ${pageData.length} properties (${uniquePageData.length} unique)`);
+                if (pageData.length > 0) {
+                    allProperties = allProperties.concat(pageData);
+                    console.log(`   ✓ Found ${pageData.length} properties`);
                     console.log(`   📊 Total: ${allProperties.length}`);
                     
                     // Save progress every 10 pages
@@ -220,7 +212,8 @@ async function scrapeZonalValues() {
                         saveProgress(allProperties, currentPage);
                     }
                 } else {
-                    console.log(`   ⚠ No unique data found on this page`);
+                    console.log(`   ⚠ No data found on this page`);
+                    failedPages.push(currentPage);
                 }
                 
                 // Check if we should continue

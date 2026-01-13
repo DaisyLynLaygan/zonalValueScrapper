@@ -1,0 +1,1532 @@
+[
+  {
+    "Street": "A C CORTES AVE",
+    "Description": "FRM BOUNDARY OF BRGY. IBABAO (P. BURGOS ST.)   TO PLARIDEL ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "42,530.00"
+  },
+  {
+    "Street": "A C CORTES AVE",
+    "Description": "FRM BOUNDARY OF BRGY. IBABAO (P. BURGOS ST.)   TO PLARIDEL ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "42,000.00"
+  },
+  {
+    "Street": "A C CORTES AVE",
+    "Description": "FRM BOUNDARY OF BRGY. IBABAO (P. BURGOS ST.)   TO PLARIDEL ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "36,750.00"
+  },
+  {
+    "Street": "A C CORTES AVE",
+    "Description": "INTERIOR W/CAR ACCESS",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,750.00"
+  },
+  {
+    "Street": "P. BURGOS STREET",
+    "Description": "F. MENDOZA ST. TO G OUANO ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "21,540.00"
+  },
+  {
+    "Street": "P. BURGOS STREET",
+    "Description": "F. MENDOZA ST. TO G OUANO ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "18,780.00"
+  },
+  {
+    "Street": "P. BURGOS STREET",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,800.00"
+  },
+  {
+    "Street": "F. MENDOZA ST.",
+    "Description": "P. BURGOS ST. TO BRIONES ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "21,200.00"
+  },
+  {
+    "Street": "F. MENDOZA ST.",
+    "Description": "P. BURGOS ST. TO BRIONES ST.",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "18,150.00"
+  },
+  {
+    "Street": "F. MENDOZA ST.",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,400.00"
+  },
+  {
+    "Street": "J. BRIONES ST. (FORMERLY PLARIDEL ST.)",
+    "Description": "FRM . F. MENDOZA ST. TO   A.C. CORTES AVENUE",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "42,530.00"
+  },
+  {
+    "Street": "J. BRIONES ST. (FORMERLY PLARIDEL ST.)",
+    "Description": "FRM . F. MENDOZA ST. TO   A.C. CORTES AVENUE",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "26,250.00"
+  },
+  {
+    "Street": "J. BRIONES ST. (FORMERLY PLARIDEL ST.)",
+    "Description": "FRM . F. MENDOZA ST. TO   A.C. CORTES AVENUE",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "36,750.00"
+  },
+  {
+    "Street": "J. BRIONES ST. (FORMERLY PLARIDEL ST.)",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "12,540.00"
+  },
+  {
+    "Street": "S. OUANO ST (FORMERLY G.  OUANO STREET)",
+    "Description": "BURGOS-PLARIDEL",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "26,750.00"
+  },
+  {
+    "Street": "S. OUANO ST (FORMERLY G.  OUANO STREET)",
+    "Description": "BURGOS-PLARIDEL",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "25,200.00"
+  },
+  {
+    "Street": "S. OUANO ST (FORMERLY G.  OUANO STREET)",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,280.00"
+  },
+  {
+    "Street": "R. COLINA ST (FORMERLY LIBERTAD STREET)",
+    "Description": "RIZAL-BURGOS",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "63,000.00"
+  },
+  {
+    "Street": "R. COLINA ST (FORMERLY LIBERTAD STREET)",
+    "Description": "RIZAL-BURGOS",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "23,100.00"
+  },
+  {
+    "Street": "R. COLINA ST (FORMERLY LIBERTAD STREET)",
+    "Description": "RIZAL-BURGOS",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "12,600.00"
+  },
+  {
+    "Street": "R. COLINA ST (FORMERLY LIBERTAD STREET)",
+    "Description": "RIZAL-BURGOS",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "R. COLINA ST (FORMERLY LIBERTAD STREET)",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,500.00"
+  },
+  {
+    "Street": "PLARIDEL STREET",
+    "Description": "A.C. CORTES AVE. TO BUTUANON RIVER",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "42,530.00"
+  },
+  {
+    "Street": "PLARIDEL STREET",
+    "Description": "A.C. CORTES AVE. TO BUTUANON RIVER",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "36,750.00"
+  },
+  {
+    "Street": "PLARIDEL STREET",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,600.00"
+  },
+  {
+    "Street": "M. FERNAN ST. (U.N. AVENUE)",
+    "Description": "PACIFIC MALL TO MARCELO FERNAN BRIDGE",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "63,000.00"
+  },
+  {
+    "Street": "M. FERNAN ST. (U.N. AVENUE)",
+    "Description": "PACIFIC MALL TO MARCELO FERNAN BRIDGE",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "47,250.00"
+  },
+  {
+    "Street": "M. FERNAN ST. (U.N. AVENUE)",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "14,400.00"
+  },
+  {
+    "Street": "SANCHEZ STREET",
+    "Description": "S.B. CABAHUG ST.-PLARIDEL",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "52,140.00"
+  },
+  {
+    "Street": "SANCHEZ STREET",
+    "Description": "S.B. CABAHUG ST.-PLARIDEL",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "21,700.00"
+  },
+  {
+    "Street": "SANCHEZ STREET",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,540.00"
+  },
+  {
+    "Street": "SITIO LIONG",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "21,540.00"
+  },
+  {
+    "Street": "SITIO LIONG",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "18,660.00"
+  },
+  {
+    "Street": "SITIO LIONG",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,140.00"
+  },
+  {
+    "Street": "MARCIANO QUEZON (FORMERLY P. BURGOS STREET)",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "125,000.00"
+  },
+  {
+    "Street": "MARCIANO QUEZON (FORMERLY P. BURGOS STREET)",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "25,840.00"
+  },
+  {
+    "Street": "MARCIANO QUEZON (FORMERLY P. BURGOS STREET)",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "24,150.00"
+  },
+  {
+    "Street": "MARCIANO QUEZON (FORMERLY P. BURGOS STREET)",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,650.00"
+  },
+  {
+    "Street": "ALL OTHERS STREETS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "15,420.00"
+  },
+  {
+    "Street": "ALL OTHERS STREETS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "10,400.00"
+  },
+  {
+    "Street": "ALL OTHERS STREETS",
+    "Description": "INTERIOR",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "6,400.00"
+  },
+  {
+    "Street": "SILVER SEA SUBDIVISION",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,090.00"
+  },
+  {
+    "Street": "ALL OTHER SUBDIVISIONS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "12,550.00"
+  },
+  {
+    "Street": "AMAIA STEPS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL CONDOMINIUM",
+    "Zonal Value": "114,450.00"
+  },
+  {
+    "Street": "AMAIA STEPS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "108,900.00"
+  },
+  {
+    "Street": "AMAIA STEPS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "42,780.00"
+  },
+  {
+    "Street": "CASA MIRA TOWERS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "125,000.00"
+  },
+  {
+    "Street": "ALL OTHER CONDOMINIUMS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL CONDOMINIUM",
+    "Zonal Value": "116,050.00"
+  },
+  {
+    "Street": "ALL OTHER CONDOMINIUMS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "94,670.00"
+  },
+  {
+    "Street": "ALL OTHER CONDOMINIUMS",
+    "Description": "",
+    "Barangay": "ALANG-ALANG",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "33,340.00"
+  },
+  {
+    "Street": "A.S. FORTUNA ST (FORMERLY BAKILID-BANILAD ROAD)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. BANILAD TO M.C. BRIONES ST. (NATIONAL HIGHWAY)",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "66,650.00"
+  },
+  {
+    "Street": "A.S. FORTUNA ST (FORMERLY BAKILID-BANILAD ROAD)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. BANILAD TO M.C. BRIONES ST. (NATIONAL HIGHWAY)",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "57,750.00"
+  },
+  {
+    "Street": "A.S. FORTUNA ST (FORMERLY BAKILID-BANILAD ROAD)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. BANILAD TO M.C. BRIONES ST. (NATIONAL HIGHWAY)",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "43,200.00"
+  },
+  {
+    "Street": "A.S. FORTUNA ST (FORMERLY BAKILID-BANILAD ROAD)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. BANILAD TO M.C. BRIONES ST. (NATIONAL HIGHWAY)",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "57,750.00"
+  },
+  {
+    "Street": "A.S. FORTUNA ST (FORMERLY BAKILID-BANILAD ROAD)",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "25,730.00"
+  },
+  {
+    "Street": "BAKILID BARRIO ROAD",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "19,400.00"
+  },
+  {
+    "Street": "BAKILID BARRIO ROAD",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,750.00"
+  },
+  {
+    "Street": "BAKILID BARRIO ROAD",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "17,050.00"
+  },
+  {
+    "Street": "BAKILID BARRIO ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "8,400.00"
+  },
+  {
+    "Street": "ALL OTHER STREETS",
+    "Description": "ALONG THE ROAD",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "ALL OTHER STREETS",
+    "Description": "ALONG THE ROAD",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,750.00"
+  },
+  {
+    "Street": "ALL OTHER STREETS",
+    "Description": "ALONG THE ROAD",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "16,800.00"
+  },
+  {
+    "Street": "ALL OTHER STREETS",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "8,400.00"
+  },
+  {
+    "Street": "M.C BRIONES (CEBU NORTH ROAD-HIGHWAY)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. TIPOLO TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "52,600.00"
+  },
+  {
+    "Street": "M.C BRIONES (CEBU NORTH ROAD-HIGHWAY)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. TIPOLO TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "42,000.00"
+  },
+  {
+    "Street": "M.C BRIONES (CEBU NORTH ROAD-HIGHWAY)",
+    "Description": "FROM BOUNDARY POINT OF BRGY. TIPOLO TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "45,680.00"
+  },
+  {
+    "Street": "M.C BRIONES (CEBU NORTH ROAD-HIGHWAY)",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "22,260.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM M.C. BRIONES ST. TO V. ALBAÑO ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "28,150.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM M.C. BRIONES ST. TO V. ALBAÑO ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "24,360.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM M.C. BRIONES ST. TO V. ALBAÑO ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "23,630.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM M.C. BRIONES ST. TO V. ALBAÑO ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "24,360.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,070.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM V. ALBAÑO ST. TO BOUNDARY OF CASUNTINGAN",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "23,420.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM V. ALBAÑO ST. TO BOUNDARY OF CASUNTINGAN",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "FROM V. ALBAÑO ST. TO BOUNDARY OF CASUNTINGAN",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "20,900.00"
+  },
+  {
+    "Street": "L. JAYME ST.",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,760.00"
+  },
+  {
+    "Street": "V. ALBAÑO ST.",
+    "Description": "FROM A.S. FORTUNA ST., TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "24,120.00"
+  },
+  {
+    "Street": "V. ALBAÑO ST.",
+    "Description": "FROM A.S. FORTUNA ST., TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "21,000.00"
+  },
+  {
+    "Street": "V. ALBAÑO ST.",
+    "Description": "FROM A.S. FORTUNA ST., TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "23,100.00"
+  },
+  {
+    "Street": "V. ALBAÑO ST.",
+    "Description": "INTERIOR LOTS - CAR ACCESS",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,760.00"
+  },
+  {
+    "Street": "ANCIETO SENO ST.",
+    "Description": "FROM BOUNDARY CASUNTINGAN TO A.S. FORTUNA ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "24,120.00"
+  },
+  {
+    "Street": "ANCIETO SENO ST.",
+    "Description": "FROM BOUNDARY CASUNTINGAN TO A.S. FORTUNA ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "20,850.00"
+  },
+  {
+    "Street": "ANCIETO SENO ST.",
+    "Description": "FROM BOUNDARY CASUNTINGAN TO A.S. FORTUNA ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "21,000.00"
+  },
+  {
+    "Street": "ANCIETO SENO ST.",
+    "Description": "INTERIOR LOTS - CAR ACCESS",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,760.00"
+  },
+  {
+    "Street": "BAKILID-CASUNTINGAN ROAD",
+    "Description": "FROM ANICETO SENO ST. TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "23,420.00"
+  },
+  {
+    "Street": "BAKILID-CASUNTINGAN ROAD",
+    "Description": "FROM ANICETO SENO ST. TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "130,750.00"
+  },
+  {
+    "Street": "BAKILID-CASUNTINGAN ROAD",
+    "Description": "FROM ANICETO SENO ST. TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "BAKILID-CASUNTINGAN ROAD",
+    "Description": "FROM ANICETO SENO ST. TO L. JAYME ST.",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "20,900.00"
+  },
+  {
+    "Street": "BAKILID-CASUNTINGAN ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,760.00"
+  },
+  {
+    "Street": "E.V. ESPINA ST. / SACRIS ROAD",
+    "Description": "FROM BOUNDARY OF TIPOLO TO A. SENO ST",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "27,930.00"
+  },
+  {
+    "Street": "E.V. ESPINA ST. / SACRIS ROAD",
+    "Description": "FROM BOUNDARY OF TIPOLO TO A. SENO ST",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "22,790.00"
+  },
+  {
+    "Street": "E.V. ESPINA ST. / SACRIS ROAD",
+    "Description": "FROM BOUNDARY OF TIPOLO TO A. SENO ST",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "24,150.00"
+  },
+  {
+    "Street": "E.V. ESPINA ST. / SACRIS ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "14,910.00"
+  },
+  {
+    "Street": "ALBAÑO SUBDIVISION",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "23,520.00"
+  },
+  {
+    "Street": "TYKA HOMES",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "17,960.00"
+  },
+  {
+    "Street": "RAINBOW HOUSING",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,070.00"
+  },
+  {
+    "Street": "ALL OTHER SUBDIVISIONS",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,750.00"
+  },
+  {
+    "Street": "J TOWER RESIDENCES",
+    "Description": "",
+    "Barangay": "BAKILID",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "130,750.00"
+  },
+  {
+    "Street": "ANACLETO SENO STREET",
+    "Description": "HERNAN CORTES-CASUNTINGAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "24,150.00"
+  },
+  {
+    "Street": "ANACLETO SENO STREET",
+    "Description": "HERNAN CORTES-CASUNTINGAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,800.00"
+  },
+  {
+    "Street": "ANACLETO SENO STREET",
+    "Description": "HERNAN CORTES-CASUNTINGAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "21,000.00"
+  },
+  {
+    "Street": "ANACLETO SENO STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "11,450.00"
+  },
+  {
+    "Street": "A S FORTUNA STREET",
+    "Description": "ALBANO SUBD-HOLY FAMILY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "63,000.00"
+  },
+  {
+    "Street": "A S FORTUNA STREET",
+    "Description": "ALBANO SUBD-HOLY FAMILY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "63,000.00"
+  },
+  {
+    "Street": "A S FORTUNA STREET",
+    "Description": "ALBANO SUBD-HOLY FAMILY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "37,170.00"
+  },
+  {
+    "Street": "A S FORTUNA STREET",
+    "Description": "ALBANO SUBD-HOLY FAMILY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "52,500.00"
+  },
+  {
+    "Street": "A S FORTUNA STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,850.00"
+  },
+  {
+    "Street": "ELIAS ESPINA STREET",
+    "Description": "HERNAN CORTES-CEBU CITY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "20,550.00"
+  },
+  {
+    "Street": "ELIAS ESPINA STREET",
+    "Description": "HERNAN CORTES-CEBU CITY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "17,640.00"
+  },
+  {
+    "Street": "ELIAS ESPINA STREET",
+    "Description": "HERNAN CORTES-CEBU CITY",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "ELIAS ESPINA STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "12,080.00"
+  },
+  {
+    "Street": "H. CORTES STREET",
+    "Description": "TIPOLO-CABANCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "26,250.00"
+  },
+  {
+    "Street": "H. CORTES STREET",
+    "Description": "TIPOLO-CABANCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "20,790.00"
+  },
+  {
+    "Street": "H. CORTES STREET",
+    "Description": "TIPOLO-CABANCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "23,100.00"
+  },
+  {
+    "Street": "H. CORTES STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "13,130.00"
+  },
+  {
+    "Street": "M L QUEZON STREET",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "12,600.00"
+  },
+  {
+    "Street": "M L QUEZON STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,500.00"
+  },
+  {
+    "Street": "P. REMEDIO STREET",
+    "Description": "A.S. FORTUNA-CABANGCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "17,250.00"
+  },
+  {
+    "Street": "P. REMEDIO STREET",
+    "Description": "A.S. FORTUNA-CABANGCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "14,700.00"
+  },
+  {
+    "Street": "P. REMEDIO STREET",
+    "Description": "A.S. FORTUNA-CABANGCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "79,700.00"
+  },
+  {
+    "Street": "P. REMEDIO STREET",
+    "Description": "A.S. FORTUNA-CABANGCALAN",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "14,910.00"
+  },
+  {
+    "Street": "P. REMEDIO STREET",
+    "Description": "INTERIOR",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "9,450.00"
+  },
+  {
+    "Street": "TALAMBAN ACCESS, ADJACENT TO STO. NIÑO VILLAGE",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "12,600.00"
+  },
+  {
+    "Street": "TALAMBAN ACCESS, ADJACENT TO STO. NIÑO VILLAGE",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "6,300.00"
+  },
+  {
+    "Street": "STO NINO VILLAGE",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "24,300.00"
+  },
+  {
+    "Street": "HOLY FAMILY VILLAGE",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,700.00"
+  },
+  {
+    "Street": "EL DORADO SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "17,640.00"
+  },
+  {
+    "Street": "LORD OF MERCY SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,750.00"
+  },
+  {
+    "Street": "GREEN PLAINS SUBD",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,600.00"
+  },
+  {
+    "Street": "MANGO GREEN SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "17,330.00"
+  },
+  {
+    "Street": "ST. MARTIN SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,380.00"
+  },
+  {
+    "Street": "ALBANO SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "16,380.00"
+  },
+  {
+    "Street": "FLORIMER SUBD.",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "13,970.00"
+  },
+  {
+    "Street": "HIDDEN HOMES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "13,020.00"
+  },
+  {
+    "Street": "SOLI GRANDE CONDOMIMIUM",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "79,700.00"
+  },
+  {
+    "Street": "SOLI GRANDE CONDOMIMIUM",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "49,560.00"
+  },
+  {
+    "Street": "MIDPOINT RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "122,230.00"
+  },
+  {
+    "Street": "MIDPOINT RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "122,230.00"
+  },
+  {
+    "Street": "MIDPOINT RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "59,430.00"
+  },
+  {
+    "Street": "MIDORI RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "102,500.00"
+  },
+  {
+    "Street": "MIDORI RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "PARKING SLOT",
+    "Zonal Value": "59,430.00"
+  },
+  {
+    "Street": "ALL OTHER CONDOMINIUMS",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "86,730.00"
+  },
+  {
+    "Street": "CHATSWOOD RESIDENCES",
+    "Description": "",
+    "Barangay": "BANILAD",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL CONDOMINIUM",
+    "Zonal Value": "110,700.00"
+  },
+  {
+    "Street": "BASAK-DUNGOAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "10,250.00"
+  },
+  {
+    "Street": "BASAK-DUNGOAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "8,200.00"
+  },
+  {
+    "Street": "BASAK-DUNGOAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "9,230.00"
+  },
+  {
+    "Street": "BASAK-DUNGOAN ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "5,130.00"
+  },
+  {
+    "Street": "BASAK-PAGSABUNGAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "18,700.00"
+  },
+  {
+    "Street": "BASAK-PAGSABUNGAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,250.00"
+  },
+  {
+    "Street": "BASAK-PAGSABUNGAN ROAD",
+    "Description": "CEBU NORTH RD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "15,380.00"
+  },
+  {
+    "Street": "BASAK-PAGSABUNGAN ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "6,150.00"
+  },
+  {
+    "Street": "H ABELLANA STREET",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO DECA HOMES SUBDIVISION",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "18,220.00"
+  },
+  {
+    "Street": "H ABELLANA STREET",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO DECA HOMES SUBDIVISION",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "9,210.00"
+  },
+  {
+    "Street": "H ABELLANA STREET",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO DECA HOMES SUBDIVISION",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "40,750.00"
+  },
+  {
+    "Street": "H ABELLANA STREET",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO DECA HOMES SUBDIVISION",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "15,580.00"
+  },
+  {
+    "Street": "H ABELLANA STREET",
+    "Description": "INTERIOR-CAR ACCESS",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "7,380.00"
+  },
+  {
+    "Street": "H ABELLANA STREET EXTENSION",
+    "Description": "H. ABELLANA ST. TO BOUNDARY OF BARANGAY PAGSABUNGAN",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "11,720.00"
+  },
+  {
+    "Street": "H ABELLANA STREET EXTENSION",
+    "Description": "H. ABELLANA ST. TO BOUNDARY OF BARANGAY PAGSABUNGAN",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "7,040.00"
+  },
+  {
+    "Street": "H ABELLANA STREET EXTENSION",
+    "Description": "H. ABELLANA ST. TO BOUNDARY OF BARANGAY PAGSABUNGAN",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "8,690.00"
+  },
+  {
+    "Street": "H ABELLANA STREET EXTENSION",
+    "Description": "INTERIOR-CAR ACCESS",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "5,500.00"
+  },
+  {
+    "Street": "JOSE RIZAL ST. (NATIONAL HIGHWAY)",
+    "Description": "E. LLENES ST. TO CORNER OF H. ABELLANA ST. (BASAK ELEMENTARY)",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "40,750.00"
+  },
+  {
+    "Street": "JOSE RIZAL ST. (NATIONAL HIGHWAY)",
+    "Description": "E. LLENES ST. TO CORNER OF H. ABELLANA ST. (BASAK ELEMENTARY)",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "18,100.00"
+  },
+  {
+    "Street": "JOSE RIZAL ST. (NATIONAL HIGHWAY)",
+    "Description": "E. LLENES ST. TO CORNER OF H. ABELLANA ST. (BASAK ELEMENTARY)",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "29,130.00"
+  },
+  {
+    "Street": "JOSE RIZAL ST. (NATIONAL HIGHWAY)",
+    "Description": "INTERIOR-CAR ACCESS",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "14,220.00"
+  },
+  {
+    "Street": "FATIMA ROAD",
+    "Description": "CEBU NORTH ROAD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "25,630.00"
+  },
+  {
+    "Street": "FATIMA ROAD",
+    "Description": "CEBU NORTH ROAD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "15,380.00"
+  },
+  {
+    "Street": "FATIMA ROAD",
+    "Description": "CEBU NORTH ROAD-LABOGON",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "INDUSTRIAL",
+    "Zonal Value": "23,070.00"
+  },
+  {
+    "Street": "FATIMA ROAD",
+    "Description": "INTERIOR",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "6,150.00"
+  },
+  {
+    "Street": "P. SANCHEZ ST. (PAGSABUNGAN ROAD)",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO BOUNDARY OF BARANGAY PAGSABUNGAN",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "COMMERCIAL REGULAR",
+    "Zonal Value": "18,900.00"
+  },
+  {
+    "Street": "P. SANCHEZ ST. (PAGSABUNGAN ROAD)",
+    "Description": "JOSE RIZAL ST. (NATIONAL HIGHWAY) TO BOUNDARY OF BARANGAY PAGSABUNGAN",
+    "Barangay": "BASAK",
+    "City": "MANDAUE",
+    "Province": "CEBU",
+    "Classification": "RESIDENTIAL REGULAR",
+    "Zonal Value": "10,820.00"
+  }
+]

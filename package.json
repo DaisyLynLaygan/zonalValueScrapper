@@ -1,5 +1,23 @@
 {
   "dependencies": {
     "puppeteer": "^24.34.0"
-  }
+  },
+  "name": "zonalvaluescrapper",
+  "version": "1.0.0",
+  "main": "scraper.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lopezjane/zonalValueScrapper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Lopezjane/zonalValueScrapper/issues"
+  },
+  "homepage": "https://github.com/Lopezjane/zonalValueScrapper#readme",
+  "description": ""
 }
